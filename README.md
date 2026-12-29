@@ -14,7 +14,7 @@ You need Rust (edition 2024), [`uv`](https://docs.astral.sh/uv/) and a Gemini AP
    uv sync
    ```
    The sidecar downloads its own Chromium build on first use, which takes about a minute.
-2. Get a Gemini API key ([how](docs/gemini-api-key.md)) and paste it in **Ajustes**. Maeve checks the key with Gemini and stores it in the macOS Keychain.
+2. Get a Gemini API key ([how](docs/gemini-api-key.md)) and paste it in **Ajustes**. Maeve checks the key with Gemini and stores it in the macOS Keychain, or in the Secret Service (GNOME Keyring, KWallet) on Linux.
 
 ## Run
 
@@ -34,6 +34,10 @@ Then click **Abrir en el navegador** on a failed row and solve the captcha if TE
 Maeve listens only on `127.0.0.1:47821` and rejects any request without the extension's header, so ordinary web pages can't post to it.
 
 ## Install
+
+On Arch Linux, with the [`[archxe]` repo](https://packages.buildwitharkye.me) enabled, run `sudo pacman -S maeve`. The browser extension lands in `/usr/share/maeve/extension`. To save the Gemini key you need a Secret Service provider such as GNOME Keyring or KWallet.
+
+To build a bundle yourself:
 
 ```sh
 cargo install cargo-bundle

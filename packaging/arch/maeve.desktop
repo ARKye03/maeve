@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Maeve
+Comment=Compare Mercado Libre and TEMU listings by landed cost
+Comment[es]=Compara publicaciones de Mercado Libre y TEMU por costo final
+Exec=maeve
+Icon=maeve
+Categories=Utility;
+StartupWMClass=maeve
+Terminal=false
