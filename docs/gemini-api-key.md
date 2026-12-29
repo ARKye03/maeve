@@ -7,7 +7,7 @@ Maeve uses Google's Gemini models to argue for each product and pick a winner, s
 3. Copy the key. It starts with `AIza`.
 4. In Maeve, open **Ajustes** (Settings), paste the key under **Clave de API** and click **Guardar clave**.
 
-Maeve sends the key to Gemini once to confirm it works, then saves it in the macOS Keychain. The key never goes into Maeve's settings file. To replace it, click **Cambiar clave**.
+Maeve sends the key to Gemini once to confirm it works, then saves it in the macOS Keychain, or in the Secret Service on Linux. The key never goes into Maeve's settings file. To replace it, click **Cambiar clave**.
 
 ## Free tier limits
 
